@@ -1,0 +1,5 @@
+.env
+uploader.env
+ragflow-logs/
+__pycache__/
+*.log
