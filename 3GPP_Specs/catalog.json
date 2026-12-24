@@ -1,0 +1,2352 @@
+{
+  "22.261": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/122200_122299/122261/",
+    "status": 200,
+    "versions": [
+      "19.15.00",
+      "19.14.00",
+      "19.13.00"
+    ]
+  },
+  "22.278": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/122200_122299/122278/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.01",
+      "17.02.00"
+    ]
+  },
+  "22.340": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/122300_122399/122340/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.01",
+      "17.00.00"
+    ]
+  },
+  "23.002": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123002/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "23.003": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123003/",
+    "status": 200,
+    "versions": [
+      "19.08.00",
+      "19.07.00",
+      "19.06.00"
+    ]
+  },
+  "23.040": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123040/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.03.00"
+    ]
+  },
+  "23.060": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123060/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "23.101": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123101/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "23.107": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123107/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "23.108": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123108/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "23.110": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123110/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "23.122": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123122/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "23.167": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123167/",
+    "status": 200,
+    "versions": [
+      "19.02.00",
+      "19.01.01",
+      "18.02.00"
+    ]
+  },
+  "23.168": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123100_123199/123168/",
+    "status": 404,
+    "versions": []
+  },
+  "23.203": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123203/",
+    "status": 200,
+    "versions": [
+      "19.02.00",
+      "18.00.00",
+      "17.02.00"
+    ]
+  },
+  "23.204": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123204/",
+    "status": 200,
+    "versions": [
+      "19.01.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "23.205": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123205/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "23.214": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123214/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "23.216": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123216/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.01.00"
+    ]
+  },
+  "23.228": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123228/",
+    "status": 200,
+    "versions": [
+      "19.08.00",
+      "19.07.00",
+      "19.06.00"
+    ]
+  },
+  "23.237": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123237/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "23.271": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123271/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "23.272": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123272/",
+    "status": 200,
+    "versions": [
+      "19.01.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "23.273": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123273/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "23.288": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123200_123299/123288/",
+    "status": 200,
+    "versions": [
+      "19.08.00",
+      "19.07.00",
+      "19.06.00"
+    ]
+  },
+  "23.304": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123300_123399/123304/",
+    "status": 200,
+    "versions": [
+      "19.06.00",
+      "19.05.00",
+      "18.08.00"
+    ]
+  },
+  "23.401": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123401/",
+    "status": 200,
+    "versions": [
+      "19.06.00",
+      "19.05.00",
+      "19.04.00"
+    ]
+  },
+  "23.402": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123400_123499/123402/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.03.00",
+      "17.00.00"
+    ]
+  },
+  "23.501": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123500_123599/123501/",
+    "status": 200,
+    "versions": [
+      "19.09.00",
+      "19.08.00",
+      "19.07.00"
+    ]
+  },
+  "23.502": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123500_123599/123502/",
+    "status": 200,
+    "versions": [
+      "19.09.00",
+      "19.08.00",
+      "19.07.00"
+    ]
+  },
+  "23.503": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123500_123599/123503/",
+    "status": 200,
+    "versions": [
+      "19.08.00",
+      "19.07.00",
+      "19.06.00"
+    ]
+  },
+  "23.548": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123500_123599/123548/",
+    "status": 200,
+    "versions": [
+      "19.05.00",
+      "19.04.00",
+      "18.10.00"
+    ]
+  },
+  "23.682": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/123600_123699/123682/",
+    "status": 200,
+    "versions": [
+      "19.03.00",
+      "19.02.00",
+      "18.00.00"
+    ]
+  },
+  "24.007": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124007/",
+    "status": 200,
+    "versions": [
+      "19.05.00",
+      "19.04.00",
+      "19.03.00"
+    ]
+  },
+  "24.008": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124000_124099/124008/",
+    "status": 200,
+    "versions": [
+      "19.05.00",
+      "19.04.00",
+      "18.08.00"
+    ]
+  },
+  "24.182": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124100_124199/124182/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.01.00"
+    ]
+  },
+  "24.183": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124100_124199/124183/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.01.00"
+    ]
+  },
+  "24.196": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124100_124199/124196/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "24.229": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124200_124299/124229/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "24.237": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124200_124299/124237/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.02.00"
+    ]
+  },
+  "24.301": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124300_124399/124301/",
+    "status": 200,
+    "versions": [
+      "19.08.00",
+      "19.07.00",
+      "19.06.00"
+    ]
+  },
+  "24.341": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124300_124399/124341/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.01.00"
+    ]
+  },
+  "24.501": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124500_124599/124501/",
+    "status": 200,
+    "versions": [
+      "19.08.00",
+      "19.07.00",
+      "19.06.02"
+    ]
+  },
+  "24.526": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124500_124599/124526/",
+    "status": 200,
+    "versions": [
+      "19.04.00",
+      "19.03.00",
+      "18.08.00"
+    ]
+  },
+  "24.604": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124600_124699/124604/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "24.605": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124600_124699/124605/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "24.606": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124600_124699/124606/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "24.607": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124600_124699/124607/",
+    "status": 200,
+    "versions": [
+      "19.01.00",
+      "19.00.00",
+      "18.00.00"
+    ]
+  },
+  "24.608": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124600_124699/124608/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "24.610": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124600_124699/124610/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "24.611": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124600_124699/124611/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "24.615": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124600_124699/124615/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "24.616": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124600_124699/124616/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "24.623": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124600_124699/124623/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.02.00"
+    ]
+  },
+  "24.628": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124600_124699/124628/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "24.629": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124600_124699/124629/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "24.647": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124600_124699/124647/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "24.654": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/124600_124699/124654/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "25.201": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125201/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "25.211": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125211/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "25.212": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125212/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "25.213": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125213/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "25.214": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125214/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "25.215": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/125200_125299/125215/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "25.300": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125300/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "25.301": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125301/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "25.321": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125321/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "25.322": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125322/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "25.323": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125323/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "25.331": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/125300_125399/125331/",
+    "status": 200,
+    "versions": [
+      "19.00.01",
+      "19.00.00",
+      "18.00.00"
+    ]
+  },
+  "25.401": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/125400_125499/125401/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "26.071": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/126000_126099/126071/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "26.171": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/126100_126199/126171/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "26.441": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/126400_126499/126441/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "28.530": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/128500_128599/128530/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.02.00",
+      "18.01.00"
+    ]
+  },
+  "28.531": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/128500_128599/128531/",
+    "status": 200,
+    "versions": [
+      "19.02.00",
+      "18.08.00",
+      "18.07.00"
+    ]
+  },
+  "28.532": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/128500_128599/128532/",
+    "status": 200,
+    "versions": [
+      "19.04.00",
+      "19.03.00",
+      "19.02.00"
+    ]
+  },
+  "28.533": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/128500_128599/128533/",
+    "status": 200,
+    "versions": [
+      "19.04.00",
+      "19.03.00",
+      "18.04.00"
+    ]
+  },
+  "28.540": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/128500_128599/128540/",
+    "status": 200,
+    "versions": [
+      "19.03.00",
+      "19.02.00",
+      "18.02.01"
+    ]
+  },
+  "28.541": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/128500_128599/128541/",
+    "status": 200,
+    "versions": [
+      "19.08.00",
+      "19.07.00",
+      "19.06.00"
+    ]
+  },
+  "28.545": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/128500_128599/128545/",
+    "status": 200,
+    "versions": [
+      "17.00.00",
+      "16.01.00",
+      "16.00.00"
+    ]
+  },
+  "28.550": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/128500_128599/128550/",
+    "status": 200,
+    "versions": [
+      "19.04.00",
+      "19.03.00",
+      "19.02.00"
+    ]
+  },
+  "28.552": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/128500_128599/128552/",
+    "status": 200,
+    "versions": [
+      "19.09.00",
+      "19.08.00",
+      "19.07.00"
+    ]
+  },
+  "28.554": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/128500_128599/128554/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.01"
+    ]
+  },
+  "29.002": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129000_129099/129002/",
+    "status": 200,
+    "versions": [
+      "19.01.00",
+      "19.00.00",
+      "18.00.00"
+    ]
+  },
+  "29.007": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129000_129099/129007/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "29.011": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129000_129099/129011/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "29.016": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129000_129099/129016/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "29.018": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129000_129099/129018/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "29.060": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129000_129099/129060/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.04.00"
+    ]
+  },
+  "29.061": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129000_129099/129061/",
+    "status": 200,
+    "versions": [
+      "19.01.00",
+      "19.00.00",
+      "18.01.00"
+    ]
+  },
+  "29.118": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129100_129199/129118/",
+    "status": 200,
+    "versions": [
+      "19.01.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "29.122": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129100_129199/129122/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.01"
+    ]
+  },
+  "29.128": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129100_129199/129128/",
+    "status": 200,
+    "versions": [
+      "19.02.00",
+      "19.01.00",
+      "18.00.00"
+    ]
+  },
+  "29.153": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129100_129199/129153/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "29.154": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129100_129199/129154/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "29.165": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129100_129199/129165/",
+    "status": 200,
+    "versions": [
+      "19.03.00",
+      "19.02.00",
+      "19.01.00"
+    ]
+  },
+  "29.168": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129100_129199/129168/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.01.00"
+    ]
+  },
+  "29.212": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129200_129299/129212/",
+    "status": 200,
+    "versions": [
+      "19.01.00",
+      "19.00.00",
+      "18.02.00"
+    ]
+  },
+  "29.213": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129200_129299/129213/",
+    "status": 200,
+    "versions": [
+      "19.03.00",
+      "19.02.00",
+      "18.00.00"
+    ]
+  },
+  "29.214": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129200_129299/129214/",
+    "status": 200,
+    "versions": [
+      "19.03.00",
+      "19.02.00",
+      "18.04.00"
+    ]
+  },
+  "29.215": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129200_129299/129215/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "29.217": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129200_129299/129217/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "29.219": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129200_129299/129219/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "29.222": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129200_129299/129222/",
+    "status": 200,
+    "versions": [
+      "19.08.00",
+      "19.07.00",
+      "19.06.00"
+    ]
+  },
+  "29.228": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129200_129299/129228/",
+    "status": 200,
+    "versions": [
+      "19.02.00",
+      "19.01.00",
+      "18.00.00"
+    ]
+  },
+  "29.232": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129200_129299/129232/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.01.00",
+      "18.00.00"
+    ]
+  },
+  "29.244": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129200_129299/129244/",
+    "status": 200,
+    "versions": [
+      "19.06.00",
+      "19.05.00",
+      "19.04.00"
+    ]
+  },
+  "29.250": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129200_129299/129250/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "29.251": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129200_129299/129251/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.02.00"
+    ]
+  },
+  "29.272": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129200_129299/129272/",
+    "status": 200,
+    "versions": [
+      "19.06.00",
+      "19.05.00",
+      "19.04.00"
+    ]
+  },
+  "29.274": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129200_129299/129274/",
+    "status": 200,
+    "versions": [
+      "19.06.00",
+      "19.05.00",
+      "19.04.00"
+    ]
+  },
+  "29.281": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129200_129299/129281/",
+    "status": 200,
+    "versions": [
+      "19.02.00",
+      "18.04.00",
+      "18.03.00"
+    ]
+  },
+  "29.303": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129300_129399/129303/",
+    "status": 200,
+    "versions": [
+      "19.01.00",
+      "19.00.00",
+      "18.00.00"
+    ]
+  },
+  "29.305": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129300_129399/129305/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "29.329": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129300_129399/129329/",
+    "status": 200,
+    "versions": [
+      "19.01.00",
+      "19.00.00",
+      "18.00.00"
+    ]
+  },
+  "29.338": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129300_129399/129338/",
+    "status": 200,
+    "versions": [
+      "19.03.00",
+      "18.02.00",
+      "17.02.00"
+    ]
+  },
+  "29.405": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129400_129499/129405/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "29.415": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129400_129499/129415/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "29.500": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129500/",
+    "status": 200,
+    "versions": [
+      "19.07.01",
+      "19.07.00",
+      "19.06.00"
+    ]
+  },
+  "29.501": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129501/",
+    "status": 200,
+    "versions": [
+      "19.05.00",
+      "19.04.00",
+      "19.03.00"
+    ]
+  },
+  "29.502": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129502/",
+    "status": 200,
+    "versions": [
+      "19.08.00",
+      "19.07.00",
+      "19.06.00"
+    ]
+  },
+  "29.503": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129503/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "29.504": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129504/",
+    "status": 200,
+    "versions": [
+      "19.08.00",
+      "19.07.00",
+      "19.06.00"
+    ]
+  },
+  "29.505": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129505/",
+    "status": 200,
+    "versions": [
+      "19.06.00",
+      "19.05.00",
+      "19.04.00"
+    ]
+  },
+  "29.507": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129507/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "29.508": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129508/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "29.509": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129509/",
+    "status": 200,
+    "versions": [
+      "19.06.00",
+      "19.05.00",
+      "19.04.00"
+    ]
+  },
+  "29.510": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129510/",
+    "status": 200,
+    "versions": [
+      "19.08.00",
+      "19.07.00",
+      "19.06.00"
+    ]
+  },
+  "29.511": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129511/",
+    "status": 200,
+    "versions": [
+      "19.01.00",
+      "19.00.00",
+      "18.03.00"
+    ]
+  },
+  "29.512": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129512/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "29.513": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129513/",
+    "status": 200,
+    "versions": [
+      "19.06.00",
+      "19.05.00",
+      "19.04.00"
+    ]
+  },
+  "29.514": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129514/",
+    "status": 200,
+    "versions": [
+      "19.08.00",
+      "19.07.00",
+      "19.06.00"
+    ]
+  },
+  "29.515": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129515/",
+    "status": 200,
+    "versions": [
+      "19.06.00",
+      "19.05.00",
+      "19.04.00"
+    ]
+  },
+  "29.517": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129517/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "29.518": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129518/",
+    "status": 200,
+    "versions": [
+      "19.08.00",
+      "19.07.00",
+      "19.06.00"
+    ]
+  },
+  "29.519": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129519/",
+    "status": 200,
+    "versions": [
+      "19.08.00",
+      "19.07.00",
+      "19.06.00"
+    ]
+  },
+  "29.520": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129520/",
+    "status": 200,
+    "versions": [
+      "19.08.00",
+      "19.07.00",
+      "19.06.01"
+    ]
+  },
+  "29.521": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129521/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "29.522": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129522/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "29.523": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129523/",
+    "status": 200,
+    "versions": [
+      "19.05.00",
+      "19.04.00",
+      "19.03.00"
+    ]
+  },
+  "29.524": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129524/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.01.00",
+      "17.04.00"
+    ]
+  },
+  "29.525": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129525/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "29.526": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129526/",
+    "status": 200,
+    "versions": [
+      "19.04.00",
+      "19.03.00",
+      "19.02.00"
+    ]
+  },
+  "29.531": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129531/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "29.534": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129534/",
+    "status": 200,
+    "versions": [
+      "19.03.00",
+      "19.02.00",
+      "18.04.00"
+    ]
+  },
+  "29.535": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129535/",
+    "status": 200,
+    "versions": [
+      "19.05.00",
+      "19.04.00",
+      "18.07.00"
+    ]
+  },
+  "29.536": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129536/",
+    "status": 200,
+    "versions": [
+      "19.04.00",
+      "19.03.00",
+      "19.02.00"
+    ]
+  },
+  "29.540": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129540/",
+    "status": 200,
+    "versions": [
+      "19.06.00",
+      "19.05.00",
+      "19.04.00"
+    ]
+  },
+  "29.541": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129541/",
+    "status": 200,
+    "versions": [
+      "19.03.00",
+      "19.02.00",
+      "18.03.00"
+    ]
+  },
+  "29.542": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129542/",
+    "status": 200,
+    "versions": [
+      "19.03.00",
+      "19.02.00",
+      "18.04.00"
+    ]
+  },
+  "29.550": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129550/",
+    "status": 200,
+    "versions": [
+      "19.02.00",
+      "19.01.00",
+      "18.04.00"
+    ]
+  },
+  "29.551": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129551/",
+    "status": 200,
+    "versions": [
+      "19.04.00",
+      "19.03.00",
+      "18.05.00"
+    ]
+  },
+  "29.552": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129552/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "29.554": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129554/",
+    "status": 200,
+    "versions": [
+      "19.02.01",
+      "19.02.00",
+      "19.01.00"
+    ]
+  },
+  "29.555": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129555/",
+    "status": 200,
+    "versions": [
+      "19.02.00",
+      "19.01.00",
+      "18.05.00"
+    ]
+  },
+  "29.556": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129556/",
+    "status": 200,
+    "versions": [
+      "19.04.00",
+      "19.03.00",
+      "18.06.00"
+    ]
+  },
+  "29.557": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129557/",
+    "status": 200,
+    "versions": [
+      "19.04.00",
+      "19.03.00",
+      "19.02.00"
+    ]
+  },
+  "29.558": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129558/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "29.561": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129561/",
+    "status": 200,
+    "versions": [
+      "19.06.00",
+      "19.05.00",
+      "19.04.00"
+    ]
+  },
+  "29.562": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129562/",
+    "status": 200,
+    "versions": [
+      "19.06.00",
+      "19.05.00",
+      "19.04.00"
+    ]
+  },
+  "29.563": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129563/",
+    "status": 200,
+    "versions": [
+      "19.04.00",
+      "19.03.00",
+      "19.02.00"
+    ]
+  },
+  "29.564": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129564/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "29.565": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129565/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "29.571": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129571/",
+    "status": 200,
+    "versions": [
+      "19.08.00",
+      "19.07.00",
+      "19.06.00"
+    ]
+  },
+  "29.572": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129572/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "29.573": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129573/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "29.574": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129574/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "29.575": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129575/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "29.576": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129576/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "29.591": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129591/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "29.594": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129500_129599/129594/",
+    "status": 200,
+    "versions": [
+      "19.03.00",
+      "19.02.00",
+      "18.04.00"
+    ]
+  },
+  "29.673": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/129600_129699/129673/",
+    "status": 200,
+    "versions": [
+      "19.02.00",
+      "19.01.00",
+      "18.04.00"
+    ]
+  },
+  "31.101": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/131100_131199/131101/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.01.00",
+      "18.00.00"
+    ]
+  },
+  "31.102": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/131100_131199/131102/",
+    "status": 200,
+    "versions": [
+      "19.06.00",
+      "19.05.00",
+      "19.04.00"
+    ]
+  },
+  "31.111": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/131100_131199/131111/",
+    "status": 200,
+    "versions": [
+      "19.04.00",
+      "19.03.00",
+      "18.12.00"
+    ]
+  },
+  "31.121": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/131100_131199/131121/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.07.00",
+      "18.06.00"
+    ]
+  },
+  "31.122": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/131100_131199/131122/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.07.00",
+      "18.06.00"
+    ]
+  },
+  "32.240": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/132200_132299/132240/",
+    "status": 200,
+    "versions": [
+      "19.05.00",
+      "19.04.00",
+      "18.09.00"
+    ]
+  },
+  "32.250": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/132200_132299/132250/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "32.251": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/132200_132299/132251/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "32.253": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/132200_132299/132253/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "32.254": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/132200_132299/132254/",
+    "status": 200,
+    "versions": [
+      "19.02.01",
+      "19.02.00",
+      "18.04.00"
+    ]
+  },
+  "32.255": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/132200_132299/132255/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "32.256": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/132200_132299/132256/",
+    "status": 200,
+    "versions": [
+      "19.05.00",
+      "19.04.00",
+      "19.03.00"
+    ]
+  },
+  "32.270": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/132200_132299/132270/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.03.00",
+      "18.02.00"
+    ]
+  },
+  "32.271": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/132200_132299/132271/",
+    "status": 200,
+    "versions": [
+      "19.02.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "32.272": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/132200_132299/132272/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "32.273": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/132200_132299/132273/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "32.274": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/132200_132299/132274/",
+    "status": 200,
+    "versions": [
+      "19.01.00",
+      "19.00.00",
+      "18.01.00"
+    ]
+  },
+  "32.275": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/132200_132299/132275/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.03.00"
+    ]
+  },
+  "32.276": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/132200_132299/132276/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "32.277": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/132200_132299/132277/",
+    "status": 200,
+    "versions": [
+      "19.02.00",
+      "18.01.00",
+      "18.00.00"
+    ]
+  },
+  "32.278": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/132200_132299/132278/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "32.290": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/132200_132299/132290/",
+    "status": 200,
+    "versions": [
+      "19.05.00",
+      "19.04.00",
+      "18.10.00"
+    ]
+  },
+  "32.291": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/132200_132299/132291/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "33.102": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/133100_133199/133102/",
+    "status": 200,
+    "versions": [
+      "19.01.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "33.122": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/133100_133199/133122/",
+    "status": 200,
+    "versions": [
+      "19.04.00",
+      "19.03.00",
+      "19.02.00"
+    ]
+  },
+  "33.401": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/133400_133499/133401/",
+    "status": 200,
+    "versions": [
+      "19.02.00",
+      "19.01.00",
+      "18.03.00"
+    ]
+  },
+  "33.402": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/133400_133499/133402/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.01.00",
+      "18.00.00"
+    ]
+  },
+  "33.501": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/133500_133599/133501/",
+    "status": 200,
+    "versions": [
+      "19.07.00",
+      "19.06.00",
+      "19.05.00"
+    ]
+  },
+  "35.205": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/135200_135299/135205/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "35.206": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/135200_135299/135206/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "35.231": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/135200_135299/135231/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "36.201": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136200_136299/136201/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "36.211": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136200_136299/136211/",
+    "status": 200,
+    "versions": [
+      "19.03.00",
+      "19.02.00",
+      "19.01.00"
+    ]
+  },
+  "36.212": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136200_136299/136212/",
+    "status": 200,
+    "versions": [
+      "19.03.00",
+      "19.02.00",
+      "19.01.00"
+    ]
+  },
+  "36.213": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136200_136299/136213/",
+    "status": 200,
+    "versions": [
+      "19.05.00",
+      "19.04.00",
+      "19.03.00"
+    ]
+  },
+  "36.214": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136200_136299/136214/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.01.00",
+      "18.00.00"
+    ]
+  },
+  "36.216": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136200_136299/136216/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "36.300": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136300/",
+    "status": 200,
+    "versions": [
+      "19.02.00",
+      "19.01.00",
+      "19.00.00"
+    ]
+  },
+  "36.321": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136321/",
+    "status": 200,
+    "versions": [
+      "19.03.00",
+      "19.02.00",
+      "19.01.00"
+    ]
+  },
+  "36.322": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136322/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "36.323": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136323/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.02.00"
+    ]
+  },
+  "36.331": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136300_136399/136331/",
+    "status": 200,
+    "versions": [
+      "19.04.00",
+      "19.03.00",
+      "19.02.01"
+    ]
+  },
+  "36.401": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136400_136499/136401/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.01.00",
+      "18.00.00"
+    ]
+  },
+  "36.410": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136400_136499/136410/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "36.411": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136400_136499/136411/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "36.412": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136400_136499/136412/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.01.00",
+      "18.00.00"
+    ]
+  },
+  "36.413": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136400_136499/136413/",
+    "status": 200,
+    "versions": [
+      "19.02.00",
+      "19.01.00",
+      "19.00.00"
+    ]
+  },
+  "36.414": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136400_136499/136414/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "36.420": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136400_136499/136420/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "36.421": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136400_136499/136421/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "36.422": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136400_136499/136422/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.01.00",
+      "18.00.00"
+    ]
+  },
+  "36.423": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136400_136499/136423/",
+    "status": 200,
+    "versions": [
+      "19.01.00",
+      "19.00.00",
+      "18.04.00"
+    ]
+  },
+  "36.424": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136400_136499/136424/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "36.425": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/136400_136499/136425/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "37.324": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/137300_137399/137324/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "37.340": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/137300_137399/137340/",
+    "status": 200,
+    "versions": [
+      "19.03.00",
+      "19.02.00",
+      "19.01.00"
+    ]
+  },
+  "38.201": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138200_138299/138201/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "38.211": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138200_138299/138211/",
+    "status": 200,
+    "versions": [
+      "19.05.00",
+      "19.04.00",
+      "19.03.00"
+    ]
+  },
+  "38.212": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138200_138299/138212/",
+    "status": 200,
+    "versions": [
+      "19.04.00",
+      "19.03.00",
+      "19.02.00"
+    ]
+  },
+  "38.213": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138200_138299/138213/",
+    "status": 200,
+    "versions": [
+      "19.05.00",
+      "19.04.00",
+      "19.03.00"
+    ]
+  },
+  "38.214": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138200_138299/138214/",
+    "status": 200,
+    "versions": [
+      "19.05.00",
+      "19.04.00",
+      "19.03.00"
+    ]
+  },
+  "38.215": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138200_138299/138215/",
+    "status": 200,
+    "versions": [
+      "19.04.00",
+      "19.03.00",
+      "19.02.00"
+    ]
+  },
+  "38.300": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138300_138399/138300/",
+    "status": 200,
+    "versions": [
+      "19.04.00",
+      "19.03.00",
+      "19.02.00"
+    ]
+  },
+  "38.321": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138300_138399/138321/",
+    "status": 200,
+    "versions": [
+      "19.04.00",
+      "19.03.00",
+      "19.02.00"
+    ]
+  },
+  "38.322": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138300_138399/138322/",
+    "status": 200,
+    "versions": [
+      "19.03.00",
+      "19.02.00",
+      "19.01.00"
+    ]
+  },
+  "38.323": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138300_138399/138323/",
+    "status": 200,
+    "versions": [
+      "19.01.00",
+      "19.00.00",
+      "18.05.00"
+    ]
+  },
+  "38.331": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138300_138399/138331/",
+    "status": 200,
+    "versions": [
+      "19.04.00",
+      "19.03.00",
+      "19.02.00"
+    ]
+  },
+  "38.401": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138401/",
+    "status": 200,
+    "versions": [
+      "19.03.00",
+      "19.02.00",
+      "19.01.00"
+    ]
+  },
+  "38.410": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138410/",
+    "status": 200,
+    "versions": [
+      "19.02.00",
+      "19.01.00",
+      "19.00.00"
+    ]
+  },
+  "38.411": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138411/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "38.412": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138412/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.01.00",
+      "18.00.00"
+    ]
+  },
+  "38.413": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138413/",
+    "status": 200,
+    "versions": [
+      "19.04.00",
+      "19.03.00",
+      "19.02.00"
+    ]
+  },
+  "38.414": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138414/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "38.415": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138415/",
+    "status": 200,
+    "versions": [
+      "19.01.00",
+      "19.00.00",
+      "18.02.00"
+    ]
+  },
+  "38.420": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138420/",
+    "status": 200,
+    "versions": [
+      "19.01.00",
+      "18.01.00",
+      "17.02.00"
+    ]
+  },
+  "38.421": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138421/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "38.422": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138422/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.01.00",
+      "18.00.00"
+    ]
+  },
+  "38.423": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138423/",
+    "status": 200,
+    "versions": [
+      "19.04.00",
+      "19.03.00",
+      "19.02.00"
+    ]
+  },
+  "38.424": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138424/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "38.460": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138460/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "38.461": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138461/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "38.462": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138462/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "38.463": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138463/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "38.470": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138470/",
+    "status": 200,
+    "versions": [
+      "19.02.00",
+      "19.01.00",
+      "19.00.00"
+    ]
+  },
+  "38.471": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138471/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "38.472": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138472/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.01.00",
+      "18.00.00"
+    ]
+  },
+  "38.473": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138473/",
+    "status": 200,
+    "versions": [
+      "19.04.00",
+      "19.03.00",
+      "19.02.00"
+    ]
+  },
+  "38.474": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138474/",
+    "status": 200,
+    "versions": [
+      "19.00.00",
+      "18.00.00",
+      "17.00.00"
+    ]
+  },
+  "38.475": {
+    "url": "https://www.etsi.org/deliver/etsi_ts/138400_138499/138475/",
+    "status": 404,
+    "versions": []
+  }
+}

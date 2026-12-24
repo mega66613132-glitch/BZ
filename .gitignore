@@ -1,0 +1,7 @@
+.claude-flow/
+__pycache__/
+*.env
+.env
+*.log
+KB_Platform/*.json
+.venv/
